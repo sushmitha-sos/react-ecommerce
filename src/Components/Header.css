@@ -1,0 +1,72 @@
+.heading1 {
+  font-family: cursive;
+  text-align: center;
+  background-color: aliceblue;
+  padding: 10px 0px 10px 30px;
+  margin-top: 0%;
+  color: black;
+}
+
+.homeNavlink {
+  font-size: 20px;
+  padding: 0px 50px 0px 30px;
+  font-family: cursive;
+}
+
+.booksNavlink {
+  font-size: 20px;
+  padding: 0px 50px 0px 0px;
+  font-family: cursive
+}
+
+.footwearNavlink {
+  font-size: 20px;
+  padding: 0px 50px 0px 0px;
+  font-family: cursive;
+}
+
+.groceriesNavlink {
+  font-size: 20px;
+  font-family: cursive
+}
+
+.searchboxPlacement {
+  padding: 0px 0px 0px 350px
+}
+
+.searchInput {
+  margin: 0px 2px 0px 0px;
+  width: 500px
+}
+
+.userIcon {
+  padding: 10px 0px 10px 20px;
+  font-size: 30px;
+  color: blue
+}
+
+.cartIcon {
+  padding: 10px 0px 10px 10px;
+  font-size: 30px;
+  color: blue;
+}
+
+.p1[data-count]:after {
+  position: absolute;
+  right: 45%;
+  top: 6%;
+  content: attr(data-count);
+  font-size: 40%;
+  padding: 4px 4px 4px 4px;
+  border-radius: 50%;
+  line-height: 1em;
+  color: white;
+  background: rgba(255, 0, 0, .85);
+  text-align: center;
+  min-width: 1em;
+}
+
+.logoutBtn {
+  background-color: rgb(168, 210, 247);
+
+}

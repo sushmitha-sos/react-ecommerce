@@ -1,0 +1,405 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "json-server",
+      "author": "typicode"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "body": "some comment",
+      "postId": 1
+    }
+  ],
+  "book-list": [
+    {
+      "id": 1,
+      "title": "One Indian Girl",
+      "price": "Rs.599",
+      "category": "Fiction, Romance Novel",
+      "image": "https://m.media-amazon.com/images/I/51btCZ-13mL.jpg",
+      "rating": {
+        "rate": 4.2,
+        "count": 210
+      }
+    },
+    {
+      "id": 2,
+      "title": "Reminders Of Him",
+      "price": "Rs.699",
+      "category": "Contemporary Romance, Domestic Fiction ",
+      "image": "https://m.media-amazon.com/images/I/41EiBLxybSL.jpg",
+      "rating": {
+        "rate": 4.8,
+        "count": 750
+      }
+    },
+    {
+      "id": 3,
+      "title": "It Ends With Us",
+      "price": "Rs.599",
+      "category": "Contemporary Romance,Fiction ",
+      "image": "https://m.media-amazon.com/images/I/51-mkfoqamL.jpg",
+      "rating": {
+        "rate": 4.6,
+        "count": 600
+      }
+    },
+    {
+      "id": 4,
+      "title": "The Seven Husbands of Elevyn Hugo",
+      "price": "Rs.226",
+      "category": "Contemporary Romance,Fiction ",
+      "image": "https://m.media-amazon.com/images/I/51UC6KHv8PL._SY346_.jpg",
+      "rating": {
+        "rate": 4.5,
+        "count": 600
+      }
+    },
+    {
+      "id": 5,
+      "title": "Twisted Love",
+      "price": "Rs.211",
+      "category": "Contemporary Romance,Fiction ",
+      "image": "https://m.media-amazon.com/images/I/41K+vNNFXKL.jpg",
+      "rating": {
+        "rate": 4.2,
+        "count": 600
+      }
+    },
+    {
+      "id": 6,
+      "title": "Pride And Prejudice",
+      "price": "Rs.250",
+      "category": "Contemporary Romance,Fiction ",
+      "image": "https://m.media-amazon.com/images/I/41K1F3Thx4L.jpg",
+      "rating": {
+        "rate": 4.5,
+        "count": 400
+      }
+    },
+    {
+      "id": 7,
+      "title": "It Happened One Summer",
+      "price": "Rs.211",
+      "category": "Contemporary Romance,Fiction ",
+      "image": "https://m.media-amazon.com/images/I/51o+cLA760L.jpg",
+      "rating": {
+        "rate": 4.5,
+        "count": 400
+      }
+    },
+    {
+      "id": 8,
+      "title": "The Fine Print",
+      "price": "Rs.250",
+      "category": "Contemporary Romance,Fiction ",
+      "image": "https://m.media-amazon.com/images/I/51J+IE8jptL.jpg",
+      "rating": {
+        "rate": 4.3,
+        "count": 400
+      }
+    },
+    {
+      "id": 9,
+      "title": "Book Lovers",
+      "price": "Rs.211",
+      "category": "Contemporary Romance,Fiction ",
+      "image": "https://m.media-amazon.com/images/I/51e7h2rHfKL.jpg",
+      "rating": {
+        "rate": 4.5,
+        "count": 400
+      }
+    },
+    {
+      "id": 10,
+      "title": "The Deal",
+      "price": "Rs.345",
+      "category": "Contemporary Romance,Fiction ",
+      "image": "https://m.media-amazon.com/images/I/51mqTJgNBFL.jpg",
+      "rating": {
+        "rate": 4.4,
+        "count": 450
+      }
+    },
+    {
+      "id": 11,
+      "title": "The Love Hypothesis",
+      "price": "Rs.185",
+      "category": "Contemporary Romance,Fiction ",
+      "image": "https://m.media-amazon.com/images/I/41mHLED78QL.jpg",
+      "rating": {
+        "rate": 4.6,
+        "count": 300
+      }
+    },
+    {
+      "id": 12,
+      "title": "The Great Gasby",
+      "price": "Rs.599",
+      "category": "Fiction, Tragedy ",
+      "image": "https://m.media-amazon.com/images/I/41JFqILaXyL._SX326_BO1,204,203,200_.jpg",
+      "rating": {
+        "rate": 4.4,
+        "count": 400
+      }
+    }
+  ],
+  "footwear-list": [
+    {
+      "id": 1,
+      "title": "WMK",
+      "price": "Rs.488",
+      "category": "Women's Comfort Slippers uniq design Adjustable PVC Back Strip",
+      "image": "https://m.media-amazon.com/images/I/51jBoxu3HPL._UY625_.jpg",
+      "rating": {
+        "rate": 4.2
+      }
+    },
+    {
+      "id": 2,
+      "title": "Toestep",
+      "price": "Rs.599",
+      "category": "Toestep Stylish Trendy Women Ethnic Embellished Velvet Pointed Bantu Block Heels",
+      "image": "https://m.media-amazon.com/images/I/8173tqn293L._UY695_.jpg",
+      "rating": {
+        "rate": 4.8
+      }
+    },
+    {
+      "id": 3,
+      "title": "Health Fit",
+      "price": "Rs.769",
+      "category": "Extra Soft & Comfortable Fashionable Sandal/High Heels",
+      "image": "https://m.media-amazon.com/images/I/412lo9ZLEJL._UY625_.jpg",
+      "rating": {
+        "rate": 3.5
+      }
+    },
+    {
+      "id": 4,
+      "title": "Rocia",
+      "price": "Rs.1,992",
+      "category": "Women's Criss Cross Fashionable High Heel Sandals  ",
+      "image": "https://m.media-amazon.com/images/I/51wIfj-lkAL._UY695_.jpg",
+      "rating": {
+        "rate": 4
+      }
+    },
+    {
+      "id": 5,
+      "title": "Generic",
+      "price": "Rs.949",
+      "category": "Froh Feet Women's Laceup High Heel Comfortable Sandals ",
+      "image": "https://m.media-amazon.com/images/I/61kIO7c7xxL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4.6
+      }
+    },
+    {
+      "id": 6,
+      "title": "HimQuen",
+      "price": "Rs.449",
+      "category": "Stylish Girl's High Heel Criss Cross Chunky Sole Casual wedges ",
+      "image": "https://m.media-amazon.com/images/I/61VW7OxVJuL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4.8
+      }
+    },
+    {
+      "id": 7,
+      "title": "Denill",
+      "price": "Rs.799",
+      "category": "High Heel Sandals for Women | Women's Fashion Sandal ",
+      "image": "https://m.media-amazon.com/images/I/519jRRBaTEL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4
+      }
+    },
+    {
+      "id": 8,
+      "title": "Marc Loire",
+      "price": "Rs.799",
+      "category": "Marcloire Women's & Girls' Fashion Sandal | special printed sole ",
+      "image": "https://m.media-amazon.com/images/I/615MMvq6oTL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4.3
+      }
+    },
+    {
+      "id": 9,
+      "title": "FASHION Click",
+      "price": "Rs.497",
+      "category": "Women Stylish Trending High Heel sandal",
+      "image": "https://m.media-amazon.com/images/I/41wH0aHiq+L._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 3
+      }
+    },
+    {
+      "id": 10,
+      "title": "MOSAC",
+      "price": "Rs.789",
+      "category": "Women's Fashion Sandal ",
+      "image": "https://m.media-amazon.com/images/I/51UaIw7jPZL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4.4
+      }
+    },
+    {
+      "id": 11,
+      "title": "LADOO'S",
+      "price": "Rs.630",
+      "category": "Heels for Women | High Heels for Women  ",
+      "image": "https://m.media-amazon.com/images/I/71nvgTc0sKL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 3.6
+      }
+    },
+    {
+      "id": 12,
+      "title": "Generic",
+      "price": "Rs.599",
+      "category": "transparent heel sandal for women's and girls",
+      "image": "https://m.media-amazon.com/images/I/31RmmsgthBL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4.4
+      }
+    }
+  ],
+  "groceries-list": [
+    {
+      "id": 1,
+      "price": "Rs.190",
+      "category": "Levista Classic Pure Instant Ground Coffee (100Gm Jar)",
+      "image": "https://m.media-amazon.com/images/I/71NddedeAPL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4
+      }
+    },
+    {
+      "id": 2,
+      "price": "Rs.370",
+      "category": "Saffola Honey Gold, Made with Kashmir Honey, 1Kg",
+      "image": "https://m.media-amazon.com/images/I/61pVnleyBgL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4.5
+      }
+    },
+    {
+      "id": 3,
+      "price": "Rs.99",
+      "category": "Del Monte Tomato Ketchup - Classic Blend, 950g",
+      "image": "https://m.media-amazon.com/images/I/51nrRPo4yxL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4.8
+      }
+    },
+    {
+      "id": 4,
+      "price": "Rs.240",
+      "category": "UNIBIC Cookies, Assorted Cookies, 75 g (Pack of 10) | Biscuits Combo",
+      "image": "https://m.media-amazon.com/images/I/814iBcUf1aL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4
+      }
+    },
+    {
+      "id": 5,
+      "price": "Rs.311",
+      "category": "Parachute Coconut Oil - 1 L Pet Jar - Pure coconut oil ",
+      "image": "https://m.media-amazon.com/images/I/61nBoAnPSEL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4.6
+      }
+    },
+    {
+      "id": 6,
+      "price": "Rs.160",
+      "category": "Maggi 2-Minute Masala Instant Noodles, 70 grams (Pack of 12)",
+      "image": "https://m.media-amazon.com/images/I/81Xzx5PHTFL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4.5
+      }
+    },
+    {
+      "id": 7,
+      "price": "Rs.129",
+      "category": "Fortune Sunlite Refined Sunflower Oil,   New Pack 1L",
+      "image": "https://m.media-amazon.com/images/I/51TH5xE+2sL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4.5
+      }
+    },
+    {
+      "id": 8,
+      "price": "Rs.209",
+      "category": "Amazon Brand - Vedaka Raw Peanuts, Pink, 1kg",
+      "image": "https://m.media-amazon.com/images/I/814n4ILM3NL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4.3
+      }
+    },
+    {
+      "id": 9,
+      "price": "Rs.174",
+      "category": "Quaker Oats 1kg, Rolled Oats-Wholegrain",
+      "image": "https://m.media-amazon.com/images/I/71d0wtpbxJL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4
+      }
+    },
+    {
+      "id": 10,
+      "price": "Rs.310",
+      "category": "Kellogg's Corn Flakes Original | Power of 5 ",
+      "image": "https://m.media-amazon.com/images/I/71C21Qn5HUL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4.4
+      }
+    },
+    {
+      "id": 11,
+      "price": "Rs.32",
+      "category": "Farm Fresh Potato, 1kg ",
+      "image": "https://m.media-amazon.com/images/I/313dtY-LOEL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4.5
+      }
+    },
+    {
+      "id": 12,
+      "price": "Rs.351",
+      "category": "Tata Tea Chakra Gold, 500g",
+      "image": "https://m.media-amazon.com/images/I/61BxON-2YAL._AC_UL600_FMwebp_QL65_.jpg",
+      "rating": {
+        "rate": 4.4
+      }
+    }
+  ],
+  "cart-list": [
+    {
+      "title": "One Indian Girl",
+      "price": "Rs.599",
+      "image": "https://m.media-amazon.com/images/I/51btCZ-13mL.jpg",
+      "qty": 1,
+      "id": 13
+    },
+    {
+      "title": "Health Fit",
+      "price": "Rs.769",
+      "qty": 1,
+      "image": "https://m.media-amazon.com/images/I/412lo9ZLEJL._UY625_.jpg",
+      "id": 14
+    },
+    {
+      "category": "Del Monte Tomato Ketchup - Classic Blend, 950g",
+      "price": "Rs.99",
+      "qty": 1,
+      "image": "https://m.media-amazon.com/images/I/51nrRPo4yxL._AC_UL600_FMwebp_QL65_.jpg",
+      "id": 15
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+.heading{
+   font-family: cursive; 
+   text-align: center;
+   background-color: aliceblue;
+   padding: 10px 0px 10px 0px;
+   margin-top: 0%;
+   color: black;
+}
+
+.loginCard{
+    margin: 50px 600px 0px 600px;
+    padding: 10px 10px 20px 10px;
+}
+
+.pSignIn{
+    font-size: 30px;
+    font-family: cursive;
+    text-align: center;
+}
+
+.forgotPass{
+    color: blue;
+}
+
+.loginButton{
+    padding: 5px 170px 5px 170px;
+}
+
+.footerClass{
+    text-align: center;
+    padding: 50px 0px 60px 0px;
+}
